@@ -1,6 +1,6 @@
 {
   "name": "fresco-mcp",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "MCP server for Adobe Fresco on Windows.",
   "type": "module",
   "main": "dist/index.js",

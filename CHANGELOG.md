@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.1.1 — 2026-12-29
+
 - The website has instructions to uninstall.
 
 ## 1.1.0 — 2026-12-29
