@@ -1,0 +1,14 @@
+{
+  "servers": {
+    "fresco": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "C:\\path\\to\\Fresco-MCP\\dist\\index.js"
+      ],
+      "env": {
+        "ALLOWED_PATHS": "C:\\Users\\you\\Documents\\FrescoMCP"
+      }
+    }
+  }
+}
