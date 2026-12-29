@@ -1,6 +1,6 @@
 # Test report
 
-## 2026-12-29, Fresco 5.7.1 (development build)
+## 2026-12-29, Fresco 5.7.1 (for release 0.1.0)
 
 Windows 11 Pro (build 26300), 2560 × 1600 at 150%, Fresco 5.7.1.1466 in English, Node.js 26.3.1. The built server was run through an MCP client.
 

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.1.0 — 2026-12-29
+
 - First version, for Adobe Fresco on Windows. It works Fresco's window through UI Automation and pen input, because Fresco has no scripting
   interface.
 - Documents: create, open, import `.psd` and `.psb`, save, close, and export to `.png`, `.jpg`, `.psd` and `.pdf`.
