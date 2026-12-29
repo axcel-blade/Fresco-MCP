@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.1.2 — 2026-12-29
+
+- The website has numbered steps to install the server and to start using it.
+
 ## 1.1.1 — 2026-12-29
 
 - The website has instructions to uninstall.
