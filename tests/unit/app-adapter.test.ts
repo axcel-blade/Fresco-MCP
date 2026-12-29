@@ -64,6 +64,12 @@ describe("FrescoAdapter", () => {
     expect(await run(f).run("answer_dialog", { button: "cancel" }, signal)).toMatchObject({ dialog: null });
   });
 
+  it("brings Fresco up before it reads any positions", async () => {
+    const f = canvas();
+    await run(f).run("document_info", {}, signal);
+    expect(f.requests[0]!.op).toBe("show");
+  });
+
   it("closes a first-use tip before it works", async () => {
     const f = canvas();
     f.controls.push(control("_lessonTitle"), control("_nextButton", { name: "OK" }));

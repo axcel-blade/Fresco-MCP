@@ -4,8 +4,8 @@
 
 Windows 11 Pro (build 26300), 2560 × 1600 at 150%, Fresco 5.7.1.1466 in English, Node.js 26.3.1. The built server was run through an MCP client.
 
-**Status: incomplete.** Every tool except `answer_dialog` was run in Fresco one after another while it was being developed. The complete live test
-(`pnpm test:e2e`) has not yet passed from start to end, and the last changes listed below were not confirmed in Fresco.
+**Status:** the complete live test (`pnpm test:e2e`, 32 calls in 1 min 57 s) passed. Tools it does not cover were run in Fresco one by one during
+development, except `answer_dialog`.
 
 Sample file: *The Great Wave off Kanagawa*, 960 × 662 JPEG,
 [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Great_Wave_off_Kanagawa.jpg), public domain. The imported `.psd` was exported by Fresco itself.
@@ -16,7 +16,7 @@ Sample file: *The Great Wave off Kanagawa*, 960 × 662 JPEG,
 |---|---|
 | Documents | 1200 × 800 document created and its size read back; closed, listed and reopened; `.psd` imported with its layers; saved |
 | Export | `.png` and `.jpg` are 1200 × 800, `.psd` is 1200 × 800 RGB, `.pdf` is a valid PDF |
-| Position | A 600 × 400 rectangle drawn at 300, 200 and measured in the exported `.png`: left, right and bottom edges were within 1 pixel. The top edge was hidden by other artwork. |
+| Position | A 1000 × 600 rectangle drawn at 100, 100 with a 20 pixel brush and measured in the exported `.png`: all four edges were on the expected pixel |
 | Brushes | Pixel, live and vector brushes, eraser; brush list, size 10, 20 and 40, colors, fill, undo, redo, pressure. The smudge tool was selected but not used. |
 | Layers | Add, opacity 50%, Multiply, duplicate, delete, hide, show, lock, unlock, mask, merge down, convert to pixels |
 | Images | Sample photo placed on its own layer |
@@ -26,6 +26,7 @@ Sample file: *The Great Wave off Kanagawa*, 960 × 662 JPEG,
 - Fresco crashed while the helper held references to closed controls. The helper now keeps values only.
 - Strokes ran about 20 pixels past their end. They now slow down first.
 - Drawing in a Fresco window that had been resized landed in the wrong place. The server now maximizes Fresco and checks the canvas position first.
+- Tools failed while Fresco was minimized. The server now brings it up first.
 
 ### Not confirmed
 

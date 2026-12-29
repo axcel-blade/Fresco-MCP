@@ -409,6 +409,13 @@ function Op-capture($a) {
 }
 
 # Answers Fresco's open or save dialog. Without a path the dialog is cancelled.
+# Brings Fresco up. While it is minimized, its controls have no usable position.
+function Op-show {
+  $p = Need-Fresco; $was = [FrescoNative]::IsIconic((Get-MainHandle $p))
+  Use-Foreground $p
+  if ($was) { Start-Sleep -Milliseconds 700 }
+  @{ changed = $was }
+}
 function Op-maximize { @{ changed = [FrescoNative]::Maximize((Get-MainHandle (Need-Fresco))) } }
 
 # The colors Fresco shows at screen points, given as x, y pairs. Nothing is saved.
@@ -457,7 +464,7 @@ while ($null -ne ($line = $stdin.ReadLine())) {
     $data = switch ($req.op) {
       'status' { Op-status } 'launch' { Op-launch } 'snapshot' { Op-snapshot } 'invoke' { Op-invoke $req.args }
       'click' { Op-click $req.args } 'wheel' { Op-wheel $req.args } 'text' { Op-text $req.args } 'keys' { Op-keys $req.args }
-      'stroke' { Op-stroke $req.args } 'capture' { Op-capture $req.args } 'maximize' { Op-maximize } 'pixels' { Op-pixels $req.args } 'setrange' { Op-setrange $req.args } 'filedialog' { Op-filedialog $req.args }
+      'stroke' { Op-stroke $req.args } 'capture' { Op-capture $req.args } 'show' { Op-show } 'maximize' { Op-maximize } 'pixels' { Op-pixels $req.args } 'setrange' { Op-setrange $req.args } 'filedialog' { Op-filedialog $req.args }
       default { Fail 'VALIDATION_ERROR' "Unknown operation: $($req.op)" }
     }
     $reply = @{ id = $id; ok = $true; data = $data }

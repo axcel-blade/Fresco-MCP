@@ -34,6 +34,7 @@ export class FrescoAdapter implements AppAdapter {
   async run<O extends Operation>(op: O, args: Operations[O]["args"], signal: AbortSignal): Promise<Operations[O]["result"]> {
     const ui = new Ui(this.helper, signal, this.pace);
     if (!ANYTIME.includes(op)) {
+      await ui.request("show");
       const controls = await ui.controls();
       const dialog = ui.dialog(controls);
       if (dialog) throw new ToolError("DIALOG_OPEN", `Fresco is waiting for an answer: "${dialog.title}". Ask the user, then use answer_dialog.`, dialog);
