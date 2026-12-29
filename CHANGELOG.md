@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.1.0 — 2026-12-29
+
+- The installer can remove Fresco MCP again: `-Uninstall` on Windows.
+
 ## 1.0.0 — 2026-12-29
 
 - First version, for Adobe Fresco on Windows. It works Fresco's window through UI Automation and pen input, because Fresco has no scripting

@@ -23,6 +23,8 @@ AI client ──stdio──> MCP server ──stdin/stdout──> Windows helper
 
 ## Install
 
+Adobe Fresco has no macOS version, so this server runs only on Windows.
+
 You need Windows 10 or 11, Adobe Fresco (signed in, in English), Node.js 20.12+ and pnpm. In PowerShell:
 
 ```powershell

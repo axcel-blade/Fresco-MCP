@@ -23,5 +23,6 @@ To add the server to a client, see [CLIENTS.md](CLIENTS.md).
 | `-InstallDir D:\Tools\FrescoMCP` | `FRESCO_MCP_DIR` | Install folder |
 | `-Archive file.zip` | | Install from a local release ZIP |
 | `-NoClients` | `FRESCO_MCP_CONFIGURE_CLIENTS=0` | Leave MCP client configs alone |
+| `-Uninstall` | `FRESCO_MCP_UNINSTALL=1` | Remove Fresco MCP ([details](INSTALLATION.md#uninstall)) |
 
 The install folder's contents are replaced on every run, except `.env`, `output` and `logs`. Use a folder of its own.
