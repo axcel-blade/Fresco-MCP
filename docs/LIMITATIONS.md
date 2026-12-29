@@ -2,7 +2,7 @@
 
 Adobe Fresco has no scripting interface, so this server works its window. That has consequences:
 
-- **Windows only.** Fresco for iPad and iPhone cannot be reached.
+- **Windows only.** Fresco has no macOS version, and Fresco for iPad and iPhone cannot be reached.
 - **Hands off while a tool runs.** Fresco comes to the front, and the server sends pen, mouse and keyboard input. If another window comes to
   the front during a stroke, the stroke stops and the tool fails.
 - **The screen must be unlocked**, and Fresco must not run as administrator.
